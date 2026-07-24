@@ -39,7 +39,7 @@ jobs:
       - uses: actions/setup-go@v7
         with:
           go-version-file: go.mod
-      - run: go build -v .
+      - run: go build -v ./cmd/roger
   test:
     runs-on: ubuntu-latest
     steps:
@@ -47,4 +47,4 @@ jobs:
       - uses: actions/setup-go@v7
         with:
           go-version-file: go.mod
-      - run: go test -v .
+      - run: go test -v ./...
