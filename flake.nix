@@ -27,6 +27,8 @@
 
             buildInputs = [ pkgs.go ];
 
+            subPackages = [ "cmd/roger" ];
+
             vendorHash = null;
           };
 
@@ -34,9 +36,11 @@
             packages = [
               pkgs.go
               pkgs.gopls
-              pkgs.dprint
+
               pkgs.committed
+              pkgs.dprint
               pkgs.golangci-lint
+              pkgs.typos
             ];
           };
 
