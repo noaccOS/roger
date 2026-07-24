@@ -1,0 +1,20 @@
+style = "conventional"
+allowed_types = [
+  "fix",
+  "feat",
+  "perf",
+  "chore",
+  "build",
+  "docs",
+  "style",
+  "refactor",
+  "test",
+  "ci",
+]
+allowed_scopes = []
+merge_commit = true
+imperative_subject = true
+subject_not_punctuated = true
+subject_capitalized = false
+subject_length = 500
+line_length = 500

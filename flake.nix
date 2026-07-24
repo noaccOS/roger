@@ -31,10 +31,16 @@
           };
 
           devShells.default = pkgs.mkShell {
-            packages = [ pkgs.go pkgs.gopls ];
+            packages = [
+              pkgs.go
+              pkgs.gopls
+              pkgs.dprint
+              pkgs.committed
+              pkgs.golangci-lint
+            ];
           };
 
-          formatter = pkgs.nixfmt;
+          formatter = pkgs.nixfmt-tree;
         };
     };
 }
